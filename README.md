@@ -31,11 +31,11 @@ Madinah, Saudi Arabia
 
 ### About
 
-I am **Abdulrahman Mohammed Hasan Al-Dharhani**, a developer from Madinah, Saudi Arabia focused on building **AI automation tools**, **e-commerce platforms**, and **offline-first, ad-free open-source apps** for Android and the web.
+I am **Abdulrahman Mohammed Hasan Al-Dharhani**, a Yemeni developer based in Madinah, Saudi Arabia focused on building **AI automation tools**, **e-commerce platforms**, and **offline-first, ad-free open-source apps** for Android and the web.
 
 <div dir="rtl">
 
-**عبدالرحمن محمد حسن الذرحاني** — مطوّر حلول برمجية وذكاء اصطناعي ومطوّر ومدير متاجر إلكترونية من المدينة المنورة. أعمل على بناء وكلاء الذكاء الاصطناعي، بوتات الأتمتة، المتاجر الإلكترونية، وتطبيقات أندرويد وويب مفتوحة المصدر تعمل بدون إنترنت.
+**عبدالرحمن محمد حسن الذرحاني** — مطوّر يمني للحلول البرمجية والذكاء الاصطناعي والمتاجر الإلكترونية، مقيم في المدينة المنورة. أعمل على بناء وكلاء الذكاء الاصطناعي، بوتات الأتمتة، المتاجر الإلكترونية، وتطبيقات أندرويد وويب مفتوحة المصدر تعمل بدون إنترنت.
 
 </div>
 
