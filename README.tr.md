@@ -22,11 +22,12 @@
 
 [![Portföy](https://img.shields.io/badge/Portfolio-abdulrhmanpromax.github.io-0C1B3D?style=flat-square&logo=googlechrome&logoColor=D4A017)](https://abdulrhmanpromax.github.io)
 [![E-posta](https://img.shields.io/badge/Email-abdulrhman.promax%40gmail.com-111318?style=flat-square&logo=gmail&logoColor=D4A017)](mailto:abdulrhman.promax@gmail.com)
-[![Telegram](https://img.shields.io/badge/Telegram-%40Foon__store-0C1B3D?style=flat-square&logo=telegram&logoColor=D4A017)](https://t.me/Foon_store)
+[![Telegram](https://img.shields.io/badge/Telegram-%40TTT__TRR-0C1B3D?style=flat-square&logo=telegram&logoColor=D4A017)](https://t.me/TTT_TRR)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B1%20(773)%20466--7132-111318?style=flat-square&logo=whatsapp&logoColor=D4A017)](https://wa.me/17734667132)
 
 <br/>
 
-[English](https://github.com/abdulrhmanpromax/abdulrhmanpromax/blob/main/README.md) · [العربية](https://github.com/abdulrhmanpromax/abdulrhmanpromax/blob/main/README.ar.md) · [Español](https://github.com/abdulrhmanpromax/abdulrhmanpromax/blob/main/README.es.md) · [Français](https://github.com/abdulrhmanpromax/abdulrhmanpromax/blob/main/README.fr.md) · [Deutsch](https://github.com/abdulrhmanpromax/abdulrhmanpromax/blob/main/README.de.md) · [中文](https://github.com/abdulrhmanpromax/abdulrhmanpromax/blob/main/README.zh.md) · [हिन्दी](https://github.com/abdulrhmanpromax/abdulrhmanpromax/blob/main/README.hi.md) · **Türkçe**
+[English](https://github.com/abdulrhmanpromax/abdulrhmanpromax/blob/main/README.md) · [العربية](https://github.com/abdulrhmanpromax/abdulrhmanpromax/blob/main/README.ar.md) · [Español](https://github.com/abdulrhmanpromax/abdulrhmanpromax/blob/main/README.es.md) · [Français](https://github.com/abdulrhmanpromax/abdulrhmanpromax/blob/main/README.fr.md) · [Deutsch](https://github.com/abdulrhmanpromax/abdulrhmanpromax/blob/main/README.de.md) · [Русский](https://github.com/abdulrhmanpromax/abdulrhmanpromax/blob/main/README.ru.md) · [中文](https://github.com/abdulrhmanpromax/abdulrhmanpromax/blob/main/README.zh.md) · [हिन्दी](https://github.com/abdulrhmanpromax/abdulrhmanpromax/blob/main/README.hi.md) · [اردو](https://github.com/abdulrhmanpromax/abdulrhmanpromax/blob/main/README.ur.md) · [فارسی](https://github.com/abdulrhmanpromax/abdulrhmanpromax/blob/main/README.fa.md) · **Türkçe**
 
 </div>
 
