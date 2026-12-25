@@ -18,8 +18,7 @@
 
 <br/><br/>
 
-**AI & Software Solutions Developer · E-Commerce Systems · Open-Source Builder**  
-Madinah, Saudi Arabia
+**AI & Software Solutions Developer · E-Commerce Systems · Open-Source Builder**
 
 [![Portfolio & App Store](https://img.shields.io/badge/Portfolio-abdulrhmanpromax.github.io-0C1B3D?style=flat-square&logo=googlechrome&logoColor=D4A017)](https://abdulrhmanpromax.github.io)
 [![Email](https://img.shields.io/badge/Email-abdulrhman.promax%40gmail.com-111318?style=flat-square&logo=gmail&logoColor=D4A017)](mailto:abdulrhman.promax@gmail.com)
@@ -31,11 +30,11 @@ Madinah, Saudi Arabia
 
 ### About
 
-I am **Abdulrahman Mohammed Hasan Al-Dharhani**, a Yemeni developer based in Madinah, Saudi Arabia focused on building **AI automation tools**, **e-commerce platforms**, and **offline-first, ad-free open-source apps** for Android and the web.
+I am **Abdulrahman Mohammed Hasan Al-Dharhani**, a software developer focused on building **AI automation tools**, **e-commerce platforms**, and **offline-first, ad-free open-source apps** for Android and the web.
 
 <div dir="rtl">
 
-**عبدالرحمن محمد حسن الذرحاني** — مطوّر يمني للحلول البرمجية والذكاء الاصطناعي والمتاجر الإلكترونية، مقيم في المدينة المنورة. أعمل على بناء وكلاء الذكاء الاصطناعي، بوتات الأتمتة، المتاجر الإلكترونية، وتطبيقات أندرويد وويب مفتوحة المصدر تعمل بدون إنترنت.
+**عبدالرحمن محمد حسن الذرحاني** — مطوّر حلول برمجية وذكاء اصطناعي ومتاجر إلكترونية. أعمل على بناء وكلاء الذكاء الاصطناعي، بوتات الأتمتة، المتاجر الإلكترونية، وتطبيقات أندرويد وويب مفتوحة المصدر تعمل بدون إنترنت.
 
 </div>
 
@@ -78,7 +77,7 @@ I am **Abdulrahman Mohammed Hasan Al-Dharhani**, a Yemeni developer based in Mad
 
 ### Background
 
-- **Education:** High School Diploma — Natural Science Track (`98.41%` GPA), Madinah · Studied Harvard CS50x & McKinsey Forward.
+- **Education:** High School Diploma — Natural Science Track (`98.41%` GPA) · Studied Harvard CS50x & McKinsey Forward.
 - **Languages:** Arabic (Native) · English (Advanced — `84%` certified proficiency, Arizona State University).
 - **Community:** `100+` hours of technical and community volunteering.
 
