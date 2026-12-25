@@ -1,75 +1,104 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Abdulrhman Al Dharhani — Open-Source Android & Web Developer" width="100%" />
+<img src="assets/hero-identity.jpg" alt="Abdulrahman Al-Dharhani — Visual Brand Identity" width="100%" />
 
 <br/><br/>
 
-[![App Store & Portfolio](https://img.shields.io/badge/Portfolio_%26_APK_Store-abdulrhmanpromax.github.io-D4AF37?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abdulrhmanpromax.github.io)
-[![License: MIT](https://img.shields.io/badge/All_Repos-MIT_Licensed-10B981?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](#open-source-portfolio)
-[![Android](https://img.shields.io/badge/Platform-Android_%26_Web-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#tech-stack)
+<img src="https://abdulrhmanpromax.github.io/brand/emblem.png" width="44" alt="Abdulrahman Al-Dharhani Emblem" />
+
+### **ABDULRAHMAN AL-DHARHANI**
+**Open-Source Android & Web Developer · Madinah, Saudi Arabia**
+
+[![Official App Store](https://img.shields.io/badge/APP_STORE_%26_PORTFOLIO-abdulrhmanpromax.github.io-0C1B3D?style=for-the-badge&logo=googlechrome&logoColor=D4A017)](https://abdulrhmanpromax.github.io)
+[![Open Source](https://img.shields.io/badge/OPEN_SOURCE-MIT_LICENSED-D4A017?style=for-the-badge&logo=opensourceinitiative&logoColor=0C1B3D)](#repository-directory)
+[![Flagship Build](https://img.shields.io/github/actions/workflow/status/abdulrhmanpromax/zhakkir/build-apk.yml?style=for-the-badge&label=ZHAKKIR_CI&color=0C1B3D&logo=githubactions&logoColor=D4A017)](https://github.com/abdulrhmanpromax/zhakkir/actions/workflows/build-apk.yml)
 
 <br/>
 
-**Offline-first, ad-free, open-source software crafted in Madinah, Saudi Arabia.**  
-*تطبيقات أندرويد وويب مفتوحة المصدر، بدون إعلانات وتعمل بدون إنترنت — من المدينة المنورة.*
+*Crafting offline-first, ad-free, privacy-respecting Android & web software engineered for Arabic users.*  
+*تصميم وبناء تطبيقات أندرويد وويب مفتوحة المصدر، بدون إعلانات وتعمل بدون إنترنت — من المدينة المنورة.*
 
 </div>
 
 ---
 
-## Featured Open-Source Projects
+## Featured Open-Source Applications
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/abdulrhmanpromax/zhakkir">
-        <img src="https://abdulrhmanpromax.github.io/images/zhakkir.jpg" alt="Zhakkir App" width="100%" />
+        <img src="https://abdulrhmanpromax.github.io/images/zhakkir.jpg" alt="Zhakkir — Islamic Companion App" width="100%" />
       </a>
-      <h3><img src="https://abdulrhmanpromax.github.io/icons/zhakkir.png" width="22" align="absmiddle" /> &nbsp;<a href="https://github.com/abdulrhmanpromax/zhakkir">Zhakkir — ذَكِّر</a></h3>
-      <p><b>Flagship Islamic Companion</b> — Adhkar, bundled offline audio reminders, Quran, Islamic knowledge, Prayer Times, Hijri Calendar, Qibla, Zakat Calculator, and 3 home-screen widgets.</p>
+      <h3>
+        <img src="https://abdulrhmanpromax.github.io/icons/zhakkir.png" width="24" align="absmiddle" />
+        &nbsp;<a href="https://github.com/abdulrhmanpromax/zhakkir">Zhakkir — ذَكِّر</a>
+      </h3>
+      <p><b>Flagship Offline Islamic Companion</b> · Adhkar &amp; Ruqyah, bundled offline audio reminders, Quran, Islamic knowledge, Prayer Times, Hijri Calendar, Qibla Compass, Zakat Calculator &amp; 3 home-screen widgets.</p>
       <p>
-        <a href="https://github.com/abdulrhmanpromax/zhakkir/actions/workflows/build-apk.yml"><img src="https://github.com/abdulrhmanpromax/zhakkir/actions/workflows/build-apk.yml/badge.svg" alt="Build APK" /></a>
-        <img src="https://img.shields.io/badge/Kotlin-Compose-7F52FF?logo=kotlin&logoColor=white" />
+        <img src="https://img.shields.io/badge/Kotlin-Compose-0C1B3D?style=flat-square&logo=kotlin&logoColor=D4A017" />
+        <img src="https://img.shields.io/badge/Android-API_24%E2%80%9336-D4A017?style=flat-square&logo=android&logoColor=0C1B3D" />
+        <img src="https://img.shields.io/badge/License-MIT-111318?style=flat-square" />
       </p>
-      <a href="https://github.com/abdulrhmanpromax/zhakkir/releases/latest"><b>Download APK</b></a> · <a href="https://github.com/abdulrhmanpromax/zhakkir"><b>Source Code</b></a> · <a href="https://abdulrhmanpromax.github.io/#zhakkir"><b>Live Page</b></a>
+      <a href="https://github.com/abdulrhmanpromax/zhakkir/releases/latest"><b>Download APK</b></a> ·
+      <a href="https://github.com/abdulrhmanpromax/zhakkir"><b>Source Code</b></a> ·
+      <a href="https://abdulrhmanpromax.github.io/#zhakkir"><b>App Page</b></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/abdulrhmanpromax/quran-karim-android">
         <img src="https://abdulrhmanpromax.github.io/images/quran-karim.jpg" alt="Quran Karim Android" width="100%" />
       </a>
-      <h3><img src="https://abdulrhmanpromax.github.io/icons/quran-karim.png" width="22" align="absmiddle" /> &nbsp;<a href="https://github.com/abdulrhmanpromax/quran-karim-android">Quran Karim — القرآن الكريم</a></h3>
-      <p><b>Pure Offline Quran Reader</b> — Continuous, ad-free reading with the authentic Uthmani Hafs script from King Fahd Glorious Quran Printing Complex. Ultra-lightweight native Android app.</p>
+      <h3>
+        <img src="https://abdulrhmanpromax.github.io/icons/quran-karim.png" width="24" align="absmiddle" />
+        &nbsp;<a href="https://github.com/abdulrhmanpromax/quran-karim-android">Quran Karim — القرآن الكريم</a>
+      </h3>
+      <p><b>Continuous Offline Quran Reader</b> · Smooth 60fps continuous scroll, OLED pure black &amp; day themes, auto-scroll (1–10), Media3 audio, 6 Tafsir tabs, and authentic King Fahd Complex Uthmani Hafs typography.</p>
       <p>
-        <img src="https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?logo=kotlin&logoColor=white" />
-        <img src="https://img.shields.io/badge/Offline-100%25-10B981" />
+        <img src="https://img.shields.io/badge/Kotlin-Compose-0C1B3D?style=flat-square&logo=kotlin&logoColor=D4A017" />
+        <img src="https://img.shields.io/badge/APK-3.7_MB-D4A017?style=flat-square" />
+        <img src="https://img.shields.io/badge/License-MIT-111318?style=flat-square" />
       </p>
-      <a href="https://github.com/abdulrhmanpromax/abdulrhmanpromax.github.io/releases/download/quran-karim-v3.5/quran-karim-v3.5.apk"><b>Download APK</b></a> · <a href="https://github.com/abdulrhmanpromax/quran-karim-android"><b>Source Code</b></a> · <a href="https://abdulrhmanpromax.github.io/#quran-karim"><b>Live Page</b></a>
+      <a href="https://github.com/abdulrhmanpromax/abdulrhmanpromax.github.io/releases/download/quran-karim-v3.5/quran-karim-v3.5.apk"><b>Download APK</b></a> ·
+      <a href="https://github.com/abdulrhmanpromax/quran-karim-android"><b>Source Code</b></a> ·
+      <a href="https://abdulrhmanpromax.github.io/#quran-karim"><b>App Page</b></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/abdulrhmanpromax/space-drone-mobile">
-        <img src="https://abdulrhmanpromax.github.io/images/space-drone-mobile.jpg" alt="Space Drone Mobile" width="100%" />
+        <img src="https://abdulrhmanpromax.github.io/images/space-drone-mobile.jpg" alt="Space Drone Mobile 3D VR" width="100%" />
       </a>
-      <h3><img src="https://abdulrhmanpromax.github.io/icons/space-drone-mobile.png" width="22" align="absmiddle" /> &nbsp;<a href="https://github.com/abdulrhmanpromax/space-drone-mobile">Space Drone Mobile — 3D &amp; VR</a></h3>
-      <p><b>Interactive 3D Flight Experience</b> — Touch controls, PS4 DualShock 4 gamepad support, and VR BOX stereoscopic mode built with Three.js, TypeScript, PWA &amp; Capacitor.</p>
+      <h3>
+        <img src="https://abdulrhmanpromax.github.io/icons/space-drone-mobile.png" width="24" align="absmiddle" />
+        &nbsp;<a href="https://github.com/abdulrhmanpromax/space-drone-mobile">Space Drone Mobile — 3D &amp; VR</a>
+      </h3>
+      <p><b>3D Deep-Space Flight Simulator</b> · Multi-touch virtual controls, PS4 DualShock 4 Bluetooth gamepad support, Side-by-Side VR BOX mode, 3 camera modes &amp; guided missiles across Android, iOS &amp; PWA.</p>
       <p>
-        <img src="https://img.shields.io/badge/TypeScript-Three.js-3178C6?logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/VR-PWA%20%2B%20Capacitor-119EFF" />
+        <img src="https://img.shields.io/badge/TypeScript-Three.js-0C1B3D?style=flat-square&logo=typescript&logoColor=D4A017" />
+        <img src="https://img.shields.io/badge/Capacitor-PWA_%2B_VR-D4A017?style=flat-square" />
+        <img src="https://img.shields.io/badge/License-MIT-111318?style=flat-square" />
       </p>
-      <a href="https://abdulrhmanpromax.github.io/space-drone-mobile/"><b>Play Live</b></a> · <a href="https://github.com/abdulrhmanpromax/space-drone-mobile"><b>Source Code</b></a>
+      <a href="https://abdulrhmanpromax.github.io/space-drone-mobile/"><b>Play Live</b></a> ·
+      <a href="https://github.com/abdulrhmanpromax/abdulrhmanpromax.github.io/releases/download/space-drone-mobile-v1.0.0/space-drone-mobile-v1.0.0.apk"><b>APK (185 KB)</b></a> ·
+      <a href="https://github.com/abdulrhmanpromax/space-drone-mobile"><b>Source Code</b></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/abdulrhmanpromax/Masareefak">
         <img src="https://abdulrhmanpromax.github.io/screenshots/masareefak-web.jpg" alt="Masareefak Expense Tracker" width="100%" />
       </a>
-      <h3><img src="https://abdulrhmanpromax.github.io/icons/masareefak.png" width="22" align="absmiddle" /> &nbsp;<a href="https://github.com/abdulrhmanpromax/Masareefak">Masareefak — مصاريفك</a></h3>
-      <p><b>Offline SAR Personal Finance</b> — Fast, privacy-focused multi-wallet expense tracker tailored for Saudi Riyal (SAR) users, working 100% locally without accounts or tracking.</p>
+      <h3>
+        <img src="https://abdulrhmanpromax.github.io/icons/masareefak.png" width="24" align="absmiddle" />
+        &nbsp;<a href="https://github.com/abdulrhmanpromax/Masareefak">Masareefak — مصاريفك</a>
+      </h3>
+      <p><b>Offline SAR Personal Finance</b> · Ultra-fast multi-wallet expense &amp; savings tracker built for Saudi Riyal users — zero accounts, zero network permissions, instant local analytics on Web &amp; Android.</p>
       <p>
-        <img src="https://img.shields.io/badge/React%2019-TypeScript-61DAFB?logo=react&logoColor=black" />
-        <img src="https://img.shields.io/badge/Tailwind-CSS-06B6D4?logo=tailwindcss&logoColor=white" />
+        <img src="https://img.shields.io/badge/React_19-TypeScript-0C1B3D?style=flat-square&logo=react&logoColor=D4A017" />
+        <img src="https://img.shields.io/badge/APK-177_KB-D4A017?style=flat-square" />
+        <img src="https://img.shields.io/badge/License-MIT-111318?style=flat-square" />
       </p>
-      <a href="https://abdulrhmanpromax.github.io/masareefak/"><b>Open Web App</b></a> · <a href="https://github.com/abdulrhmanpromax/Masareefak"><b>Source Code</b></a>
+      <a href="https://abdulrhmanpromax.github.io/masareefak/"><b>Open Web App</b></a> ·
+      <a href="https://github.com/abdulrhmanpromax/abdulrhmanpromax.github.io/releases/download/masareefak-offline-v1.0.0/masareefak-offline-v1.0.0.apk"><b>APK (177 KB)</b></a> ·
+      <a href="https://github.com/abdulrhmanpromax/Masareefak"><b>Source Code</b></a>
     </td>
   </tr>
 </table>
@@ -77,62 +106,79 @@
 <table width="100%">
   <tr>
     <td width="110" align="center" valign="middle">
-      <img src="https://abdulrhmanpromax.github.io/icons/yawmiyat-alqudwat.png" width="76" alt="Yawmiyat Al-Qudwat" />
+      <a href="https://github.com/abdulrhmanpromax/yawmiyat-alqudwat">
+        <img src="https://abdulrhmanpromax.github.io/icons/yawmiyat-alqudwat.png" width="76" alt="Yawmiyat Al-Qudwat" />
+      </a>
     </td>
     <td valign="middle">
       <h3><a href="https://github.com/abdulrhmanpromax/yawmiyat-alqudwat">Yawmiyat Al-Qudwat — يوميات القدوات</a></h3>
-      <p>Daily habits and routines inspired by <b>105 influential figures</b> (prophets, companions, scholars, and achievers), with progress tracking, statistics, haptics, and a calm dark UI built with Capacitor Android.</p>
-      <a href="https://abdulrhmanpromax.github.io/#yawmiyat-alqudwat"><b>Live Page</b></a> · <a href="https://github.com/abdulrhmanpromax/yawmiyat-alqudwat"><b>Source Code</b></a>
+      <p>Daily habits and routines of <b>105 influential role models</b> (prophets, companions, scholars, and achievers) with a daily progress tracker, statistics, haptic feedback, and a refined dark reading interface built with Capacitor Android.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Capacitor_6-Android-0C1B3D?style=flat-square&logo=capacitor&logoColor=D4A017" />
+        <img src="https://img.shields.io/badge/APK-3.8_MB-D4A017?style=flat-square" />
+        <img src="https://img.shields.io/badge/License-MIT-111318?style=flat-square" />
+      </p>
+      <a href="https://github.com/abdulrhmanpromax/abdulrhmanpromax.github.io/releases/download/yawmiyat-alqudwat-v1.0.0/yawmiyat-alqudwat-v1.0.0.apk"><b>Download APK</b></a> ·
+      <a href="https://github.com/abdulrhmanpromax/yawmiyat-alqudwat"><b>Source Code</b></a> ·
+      <a href="https://abdulrhmanpromax.github.io/#yawmiyat-alqudwat"><b>App Page</b></a>
     </td>
   </tr>
 </table>
 
 ---
 
-## Tech Stack
+## Live Web Platforms & Digital Products
+
+| Platform | Category | Live Link |
+|---|---|---|
+| **Official App Store & Portfolio** | Direct APK Distribution & Showcase | [abdulrhmanpromax.github.io](https://abdulrhmanpromax.github.io) |
+| **Foon Store** | Digital Subscriptions, Gift Codes & eSIM Store | [foonstore.store](https://foonstore.store) |
+| **Raheeb TV (رهيب TV)** | Arabic Streaming & Media Discovery Platform | [raheeb-tv.netlify.app](https://raheeb-tv.netlify.app/) |
+| **Family Development Foundation** | Charity Portal & Online Storefront | [fdfyemen.org](https://fdfyemen.org) |
+| **AERO-STRIKE VR Simulator** | Browser 3D / VR Flight Experience | [abdulrhmanpromax.github.io/drone](https://abdulrhmanpromax.github.io/drone/) |
+| **Rafiqak (رفيقك المرح)** | Interactive Kids Companion (Quran, Stories & Games) | [abdulrhmanpromax.github.io/rafiqak](https://abdulrhmanpromax.github.io/rafiqak/) |
+
+---
+
+## Core Tech Stack
 
 <div align="center">
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React%2019-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-0C1B3D?style=for-the-badge&logo=kotlin&logoColor=D4A017)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-0C1B3D?style=for-the-badge&logo=jetpackcompose&logoColor=D4A017)
+![Android](https://img.shields.io/badge/Android-0C1B3D?style=for-the-badge&logo=android&logoColor=D4A017)
+![TypeScript](https://img.shields.io/badge/TypeScript-0C1B3D?style=for-the-badge&logo=typescript&logoColor=D4A017)
+![React](https://img.shields.io/badge/React_19-0C1B3D?style=for-the-badge&logo=react&logoColor=D4A017)
+![Three.js](https://img.shields.io/badge/Three.js-0C1B3D?style=for-the-badge&logo=threedotjs&logoColor=D4A017)
+![Capacitor](https://img.shields.io/badge/Capacitor-0C1B3D?style=for-the-badge&logo=capacitor&logoColor=D4A017)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0C1B3D?style=for-the-badge&logo=tailwindcss&logoColor=D4A017)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0C1B3D?style=for-the-badge&logo=githubactions&logoColor=D4A017)
 
 </div>
 
 ---
 
-## Open-Source Portfolio
+## Repository Directory
 
-| Project | Focus | Stack | License |
+| Repository | Stack | Focus | License |
 |---|---|---|---|
-| [**zhakkir**](https://github.com/abdulrhmanpromax/zhakkir) | Islamic companion, Adhkar, prayer times, Qibla, widgets | Kotlin · Compose · Room | MIT |
-| [**quran-karim-android**](https://github.com/abdulrhmanpromax/quran-karim-android) | Offline Quran reader (Hafs Uthmani) | Kotlin · Compose | MIT |
-| [**space-drone-mobile**](https://github.com/abdulrhmanpromax/space-drone-mobile) | 3D drone simulator with PS4 controller & VR mode | TypeScript · Three.js · Capacitor | MIT |
-| [**Masareefak**](https://github.com/abdulrhmanpromax/Masareefak) | Offline personal finance & multi-wallet SAR tracker | React · TypeScript · Vite | MIT |
-| [**yawmiyat-alqudwat**](https://github.com/abdulrhmanpromax/yawmiyat-alqudwat) | Daily habit tracker of 105 role models | HTML/JS · Capacitor Android | MIT |
-| [**abdulrhmanpromax.github.io**](https://github.com/abdulrhmanpromax/abdulrhmanpromax.github.io) | Official showcase & direct APK download store | JS · GitHub Pages | MIT |
-
----
-
-## Engineering Principles
-
-- **Offline-First & Private:** Zero ads, zero tracking, works reliably without an internet connection.
-- **Open & Transparent:** Every public repository is MIT-licensed with bilingual docs and automated builds.
-- **Arabic-Native Craft:** RTL typography, dark reading ergonomics, and localized experiences built from the ground up.
+| [**zhakkir**](https://github.com/abdulrhmanpromax/zhakkir) | Kotlin · Compose · Room | Offline Islamic companion, audio Adhkar, prayer tools & widgets | MIT |
+| [**quran-karim-android**](https://github.com/abdulrhmanpromax/quran-karim-android) | Kotlin · Compose · Media3 | Continuous offline Quran reader with 6 Tafsirs & OLED mode | MIT |
+| [**space-drone-mobile**](https://github.com/abdulrhmanpromax/space-drone-mobile) | TypeScript · Three.js · Capacitor | 3D space drone simulator with PS4 controller & VR BOX mode | MIT |
+| [**Masareefak**](https://github.com/abdulrhmanpromax/Masareefak) | React 19 · TypeScript · Vite | Offline-first personal expense & multi-wallet SAR tracker | MIT |
+| [**yawmiyat-alqudwat**](https://github.com/abdulrhmanpromax/yawmiyat-alqudwat) | HTML/JS · Capacitor Android | Daily habit tracker inspired by 105 influential figures | MIT |
+| [**abdulrhmanpromax.github.io**](https://github.com/abdulrhmanpromax/abdulrhmanpromax.github.io) | JavaScript · GitHub Pages | Official brand portfolio & direct APK download store | MIT |
 
 ---
 
 <div dir="rtl">
 
-### نبذة مختصرة
+## نبذة تعريفية
 
-مطور شاب من **المدينة المنورة**، أبني تطبيقات أندرويد وويب **مفتوحة المصدر (MIT)**، **بدون إعلانات** وتعمل **بدون إنترنت** — مع تركيز خاص على جودة التصميم وتجربة القراءة العربية. تصفّح جميع التطبيقات وحمّل نسخ الـ APK مباشرة من [المتجر الرسمي](https://abdulrhmanpromax.github.io).
+**عبدالرحمن الظهراني** — مطوّر تطبيقات أندرويد وويب مفتوحة المصدر من **المدينة المنورة**. أركّز على بناء منتجات رقمية عربية عالية الجودة تعمل **بدون إنترنت** و**بدون إعلانات** مع عناية فائقة بالتصميم وتجربة المستخدم والأداء.
+
+- **كل المشاريع العامة** مرخّصة برخصة **MIT** وموثّقة باللغتين الإنجليزية والعربية.
+- **تحميل جميع التطبيقات مباشرةً:** عبر المتجر الرسمي [abdulrhmanpromax.github.io](https://abdulrhmanpromax.github.io).
 
 </div>
 
@@ -140,6 +186,10 @@
 
 <div align="center">
 
-<sub>Built &amp; maintained with care by <b>Abdulrhman Al Dharhani</b> · <a href="https://abdulrhmanpromax.github.io">abdulrhmanpromax.github.io</a></sub>
+<img src="https://abdulrhmanpromax.github.io/brand/wordmark.png" height="32" alt="Abdulrahman Al-Dharhani" />
+
+<br/>
+
+<sub>Designed, engineered &amp; maintained by <b>Abdulrahman Al-Dharhani</b> · <a href="https://abdulrhmanpromax.github.io">abdulrhmanpromax.github.io</a></sub>
 
 </div>
