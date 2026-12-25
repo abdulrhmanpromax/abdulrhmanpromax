@@ -24,6 +24,10 @@
 [![Email](https://img.shields.io/badge/Email-abdulrhman.promax%40gmail.com-111318?style=flat-square&logo=gmail&logoColor=D4A017)](mailto:abdulrhman.promax@gmail.com)
 [![Telegram](https://img.shields.io/badge/Telegram-%40Foon__store-0C1B3D?style=flat-square&logo=telegram&logoColor=D4A017)](https://t.me/Foon_store)
 
+<br/>
+
+**English** · [العربية](https://github.com/abdulrhmanpromax/abdulrhmanpromax/blob/main/README.ar.md) · [Español](https://github.com/abdulrhmanpromax/abdulrhmanpromax/blob/main/README.es.md) · [Français](https://github.com/abdulrhmanpromax/abdulrhmanpromax/blob/main/README.fr.md) · [Deutsch](https://github.com/abdulrhmanpromax/abdulrhmanpromax/blob/main/README.de.md) · [中文](https://github.com/abdulrhmanpromax/abdulrhmanpromax/blob/main/README.zh.md) · [हिन्दी](https://github.com/abdulrhmanpromax/abdulrhmanpromax/blob/main/README.hi.md) · [Türkçe](https://github.com/abdulrhmanpromax/abdulrhmanpromax/blob/main/README.tr.md)
+
 </div>
 
 ---
