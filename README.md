@@ -4,9 +4,19 @@
 
 <br/><br/>
 
-<img src="https://abdulrhmanpromax.github.io/brand/emblem.png" width="44" alt="Abdulrahman Al-Dharhani Emblem" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdulrhmanpromax/abdulrhmanpromax/main/assets/emblem-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="https://abdulrhmanpromax.github.io/brand/emblem.png" />
+  <img src="https://raw.githubusercontent.com/abdulrhmanpromax/abdulrhmanpromax/main/assets/emblem-dark.png" width="54" alt="Abdulrahman Al-Dharhani Emblem" />
+</picture>
 
-### **ABDULRAHMAN AL-DHARHANI**
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdulrhmanpromax/abdulrhmanpromax/main/assets/wordmark-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="https://abdulrhmanpromax.github.io/brand/wordmark.png" />
+  <img src="https://raw.githubusercontent.com/abdulrhmanpromax/abdulrhmanpromax/main/assets/wordmark-dark.png" height="44" alt="ABDULRAHMAN AL-DHARHANI" />
+</picture>
 **Open-Source Android & Web Developer · Madinah, Saudi Arabia**
 
 [![Official App Store](https://img.shields.io/badge/APP_STORE_%26_PORTFOLIO-abdulrhmanpromax.github.io-0C1B3D?style=for-the-badge&logo=googlechrome&logoColor=D4A017)](https://abdulrhmanpromax.github.io)
@@ -186,7 +196,19 @@
 
 <div align="center">
 
-<img src="https://abdulrhmanpromax.github.io/brand/wordmark.png" height="32" alt="Abdulrahman Al-Dharhani" />
+<a href="https://github.com/abdulrhmanpromax">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdulrhmanpromax/abdulrhmanpromax/main/assets/emblem-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="https://abdulrhmanpromax.github.io/brand/emblem.png" />
+    <img src="https://raw.githubusercontent.com/abdulrhmanpromax/abdulrhmanpromax/main/assets/emblem-dark.png" height="30" align="absmiddle" alt="Emblem" />
+  </picture>
+  &nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdulrhmanpromax/abdulrhmanpromax/main/assets/wordmark-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="https://abdulrhmanpromax.github.io/brand/wordmark.png" />
+    <img src="https://raw.githubusercontent.com/abdulrhmanpromax/abdulrhmanpromax/main/assets/wordmark-dark.png" height="28" align="absmiddle" alt="ABDULRAHMAN AL-DHARHANI" />
+  </picture>
+</a>
 
 <br/>
 
