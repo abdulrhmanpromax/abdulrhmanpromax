@@ -1,19 +1,17 @@
 <div align="center">
 
-<img src="assets/hero-identity.jpg" alt="Abdulrahman Mohammed Hasan Al-Dharhani" width="100%" />
-
-<br/><br/>
+<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdulrhmanpromax/abdulrhmanpromax/main/assets/emblem-dark.png" />
   <source media="(prefers-color-scheme: light)" srcset="https://abdulrhmanpromax.github.io/brand/emblem.png" />
-  <img src="https://raw.githubusercontent.com/abdulrhmanpromax/abdulrhmanpromax/main/assets/emblem-dark.png" height="36" align="absmiddle" alt="Emblem" />
+  <img src="https://raw.githubusercontent.com/abdulrhmanpromax/abdulrhmanpromax/main/assets/emblem-dark.png" height="56" align="absmiddle" alt="Emblem" />
 </picture>
 &nbsp;&nbsp;
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdulrhmanpromax/abdulrhmanpromax/main/assets/wordmark-dark.png" />
   <source media="(prefers-color-scheme: light)" srcset="https://abdulrhmanpromax.github.io/brand/wordmark.png" />
-  <img src="https://raw.githubusercontent.com/abdulrhmanpromax/abdulrhmanpromax/main/assets/wordmark-dark.png" height="34" align="absmiddle" alt="ABDULRAHMAN AL-DHARHANI" />
+  <img src="https://raw.githubusercontent.com/abdulrhmanpromax/abdulrhmanpromax/main/assets/wordmark-dark.png" height="52" align="absmiddle" alt="ABDULRAHMAN AL-DHARHANI" />
 </picture>
 
 <br/><br/>
