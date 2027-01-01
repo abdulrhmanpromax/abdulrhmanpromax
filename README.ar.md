@@ -37,6 +37,14 @@
 
 **عبدالرحمن محمد حسن الذرحاني** — مطوّر برمجيات متعدد التخصصات ومؤسس متاجر رقمية، أتخصص في **بناء وكلاء وتدفقات الذكاء الاصطناعي**، و**منصات التجارة الإلكترونية المتكاملة**، و**تطبيقات مفتوحة المصدر تعمل بدون إنترنت وبدون إعلانات** لأندرويد والويب.
 
+<div align="center">
+
+### [abdulrhmanpromax.github.io](https://abdulrhmanpromax.github.io)
+
+**المتجر والمعرض الرسمي** — كل التطبيقات والإضافات والألعاب في مكان واحد، مع تجربة مباشرة وتحميل APK وروابط الكود.
+
+</div>
+
 ---
 
 ### المشاريع مفتوحة المصدر
@@ -45,12 +53,35 @@
 |---|---|---|---|
 | [**ذكّر — Zhakkir**](https://github.com/abdulrhmanpromax/zhakkir) | رفيق إسلامي يعمل بدون إنترنت: الأذكار، منبّهات صوتية مدمجة، القرآن، مواقيت الصلاة، القبلة، الزكاة و3 ويدجات | Kotlin · Compose · Room | [APK](https://github.com/abdulrhmanpromax/zhakkir/releases/latest) · [الموقع](https://abdulrhmanpromax.github.io/#zhakkir) |
 | [**القرآن الكريم**](https://github.com/abdulrhmanpromax/quran-karim-android) | قراءة متصلة 60fps بدون إنترنت (`3.7 MB` بدون صلاحية إنترنت) بالرسم العثماني ووضع OLED و6 تفاسير | Kotlin · Compose · SQLite | [APK](https://github.com/abdulrhmanpromax/abdulrhmanpromax.github.io/releases/download/quran-karim-v3.5/quran-karim-v3.5.apk) · [الموقع](https://abdulrhmanpromax.github.io/#quran-karim) |
-| [**درون الفضاء VR**](https://github.com/abdulrhmanpromax/space-drone-mobile) | محاكي طيران فضائي ثلاثي الأبعاد مع تحكم باللمس ويد PS4 DualShock 4 ووضع VR BOX | TypeScript · Three.js · Capacitor | [جرّب](https://abdulrhmanpromax.github.io/space-drone-mobile/) · [APK](https://github.com/abdulrhmanpromax/abdulrhmanpromax.github.io/releases/download/space-drone-mobile-v1.0.0/space-drone-mobile-v1.0.0.apk) |
 | [**مصاريفك — Masareefak**](https://github.com/abdulrhmanpromax/Masareefak) | تطبيق خفيف (`177 KB`) يعمل 100% بدون إنترنت لإدارة المصاريف والمحافظ بالريال | React 19 · TypeScript · Tailwind | [ويب](https://abdulrhmanpromax.github.io/masareefak/) · [APK](https://github.com/abdulrhmanpromax/abdulrhmanpromax.github.io/releases/download/masareefak-offline-v1.0.0/masareefak-offline-v1.0.0.apk) |
 | [**يوميات القدوات**](https://github.com/abdulrhmanpromax/yawmiyat-alqudwat) | عادات وروتين 105 شخصية مؤثرة مع 8 قوالب متابعة منظّمة وإحصائيات | HTML/JS · Capacitor 6 | [APK](https://github.com/abdulrhmanpromax/abdulrhmanpromax.github.io/releases/download/yawmiyat-alqudwat-v1.0.0/yawmiyat-alqudwat-v1.0.0.apk) · [الموقع](https://abdulrhmanpromax.github.io/#yawmiyat-alqudwat) |
 | [**المتجر والمعرض الرسمي**](https://github.com/abdulrhmanpromax/abdulrhmanpromax.github.io) | البوابة الرسمية لعرض وتحميل ملفات APK لجميع المشاريع | JavaScript · GitHub Pages | [افتح](https://abdulrhmanpromax.github.io) |
 
 <sub>جميع المستودعات مفتوحة المصدر مرخّصة بموجب **رخصة MIT**.</sub>
+
+---
+
+### إضافات المتصفح
+
+ثلاث إضافات مفتوحة المصدر تحترم الخصوصية — مصدر واحد للكود، عربي وإنجليزي، بدون أي تتبّع، وكلها برخصة MIT.
+
+| الإضافة | الوظيفة | التقنيات | التحميل |
+| :--- | :--- | :--- | :--- |
+| [**NoirFlow**](https://github.com/abdulrhmanpromax/NoirFlow) | وضع ليلي تكيفي بدون وميض، سمات لكل موقع، تباين ذكي وفحص WCAG AA — منشورة على متجر موزيلا | JavaScript · Manifest V3 | [Firefox](https://addons.mozilla.org/firefox/addon/noirflow/) · [Chrome](https://github.com/abdulrhmanpromax/NoirFlow/releases/latest/download/NoirFlow-chromium.zip) · [Safari](https://github.com/abdulrhmanpromax/NoirFlow/releases/latest/download/NoirFlow-macOS.zip) |
+| [**ClipFlow**](https://github.com/abdulrhmanpromax/ClipFlow) | مدير حافظة محلي: التقاط ذكي، منع التكرار، حماية الخصوصية، وبحث يدعم العربية | JavaScript · Manifest V3 | [Chrome](https://github.com/abdulrhmanpromax/ClipFlow/releases/latest/download/ClipFlow-chromium.zip) · [Firefox](https://github.com/abdulrhmanpromax/ClipFlow/releases/latest/download/ClipFlow-firefox.zip) |
+| [**MediaFlow**](https://github.com/abdulrhmanpromax/MediaFlow) | تحميل الوسائط من كل المتصفحات من مصدر واحد، مع ملفات التزام لكل متجر | JavaScript · Manifest V3 | [البناء](https://github.com/abdulrhmanpromax/MediaFlow#commands) |
+
+---
+
+### ألعاب وعوالم ثلاثية الأبعاد
+
+ثلاثة عوالم ثلاثية الأبعاد مبنية من الصفر: محاكي طيران فضائي للجوال والمتصفح، ولعبة عالم مفتوح على بيانات صنعاء الحقيقية، وجولة ثلاثية الأبعاد داخل المسجد النبوي.
+
+| اللعبة | الوصف | التقنيات | الروابط |
+| :--- | :--- | :--- | :--- |
+| [**درون الفضاء — Space Drone**](https://github.com/abdulrhmanpromax/space-drone-mobile) | محاكي طيران فضائي ثلاثي الأبعاد مع تحكم باللمس ويد PS4 DualShock 4 ووضع VR BOX | TypeScript · Three.js · Capacitor | [جرّب](https://abdulrhmanpromax.github.io/space-drone-mobile/) · [APK](https://github.com/abdulrhmanpromax/abdulrhmanpromax.github.io/releases/download/space-drone-mobile-v1.0.0/space-drone-mobile-v1.0.0.apk) |
+| [**صنعاء عالم مفتوح**](https://github.com/abdulrhmanpromax/sanaa-open-world) | لعبة عالم مفتوح على مساحة `1.77 × 2.34 كم` من صنعاء الحقيقية: 455 طريقاً و3,800 مبنى حقيقي، مرور يمني، وأربعة أوقات لليوم | JavaScript · Three.js · WebGL 2 | [الكود](https://github.com/abdulrhmanpromax/sanaa-open-world) · [طريقة التشغيل](https://github.com/abdulrhmanpromax/sanaa-open-world#العربية) |
+| [**المسجد النبوي 3D**](https://github.com/abdulrhmanpromax/haram-3d) | جولة ثلاثية الأبعاد داخل المسجد النبوي: من الساحة إلى الرواق، بأذان المدينة وصوت ثلاثي الأبعاد وتفاعل مع المصاحف وحلقة التحفيظ | JavaScript · Three.js · Vite | [الكود](https://github.com/abdulrhmanpromax/haram-3d) · [طريقة التشغيل](https://github.com/abdulrhmanpromax/haram-3d#العربية) |
 
 ---
 
