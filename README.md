@@ -82,11 +82,19 @@ Three open-source, privacy-first browser extensions — one shared codebase styl
 
 Three 3D worlds built from scratch: a WebGL flight sim for Android, iOS and the browser, an open-world driving game on real Sanaa map data, and an immersive 3D visit to Al-Masjid an-Nabawi.
 
+<div align="center">
+
+<a href="https://abdulrhmanpromax.github.io/space-drone-mobile/"><img src="https://raw.githubusercontent.com/abdulrhmanpromax/space-drone-mobile/main/docs/preview.jpg" width="32%" alt="Space Drone Mobile — 3D space flight simulator"></a>
+<a href="https://abdulrhmanpromax.github.io/sanaa-open-world/"><img src="https://raw.githubusercontent.com/abdulrhmanpromax/sanaa-open-world/main/docs/preview.jpg" width="32%" alt="Sanaa Open World — open-world driving game on real Sanaa map data"></a>
+<a href="https://abdulrhmanpromax.github.io/haram-3d/"><img src="https://raw.githubusercontent.com/abdulrhmanpromax/haram-3d/main/docs/preview.jpg" width="32%" alt="Al-Masjid an-Nabawi 3D — first-person 3D visit"></a>
+
+</div>
+
 | Game | What it is | Built with | Play / Source |
 | :--- | :--- | :--- | :--- |
 | [**Space Drone Mobile**](https://github.com/abdulrhmanpromax/space-drone-mobile) | 3D deep-space flight simulator with multi-touch, PS4 DualShock 4 and VR BOX mode | TypeScript · Three.js · Capacitor | [Play](https://abdulrhmanpromax.github.io/space-drone-mobile/) · [APK](https://github.com/abdulrhmanpromax/abdulrhmanpromax.github.io/releases/download/space-drone-mobile-v1.0.0/space-drone-mobile-v1.0.0.apk) |
-| [**Sanaa Open World — صنعاء عالم مفتوح**](https://github.com/abdulrhmanpromax/sanaa-open-world) | Open-world driving game on `1.77 × 2.34 km` of real Sanaa: 455 OpenStreetMap roads, 3,800 real buildings, Yemeni traffic and four times of day | JavaScript · Three.js · WebGL 2 | [Source](https://github.com/abdulrhmanpromax/sanaa-open-world) · [How to run](https://github.com/abdulrhmanpromax/sanaa-open-world#run-it-locally) |
-| [**Al-Masjid an-Nabawi 3D — المسجد النبوي**](https://github.com/abdulrhmanpromax/haram-3d) | First-person 3D visit to the Prophet's Mosque: courtyard to portico, the real Madinah Adhan, 3D positional audio, Quran and Tahfeez interaction | JavaScript · Three.js · Vite | [Source](https://github.com/abdulrhmanpromax/haram-3d) · [How to run](https://github.com/abdulrhmanpromax/haram-3d#run-it-locally) |
+| [**Sanaa Open World — صنعاء عالم مفتوح**](https://github.com/abdulrhmanpromax/sanaa-open-world) | Open-world driving game on `1.77 × 2.34 km` of real Sanaa: 455 OpenStreetMap roads, 3,800 real buildings, Yemeni traffic and four times of day | JavaScript · Three.js · WebGL 2 | [**Play**](https://abdulrhmanpromax.github.io/sanaa-open-world/) · [Source](https://github.com/abdulrhmanpromax/sanaa-open-world) |
+| [**Al-Masjid an-Nabawi 3D — المسجد النبوي**](https://github.com/abdulrhmanpromax/haram-3d) | First-person 3D visit to the Prophet's Mosque: courtyard to portico, the real Madinah Adhan, 3D positional audio, Quran and Tahfeez interaction | JavaScript · Three.js · Vite | [**Visit**](https://abdulrhmanpromax.github.io/haram-3d/) · [Source](https://github.com/abdulrhmanpromax/haram-3d) |
 
 ---
 
