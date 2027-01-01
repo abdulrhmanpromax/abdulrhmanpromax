@@ -41,6 +41,14 @@ I am **Abdulrahman Mohammed Hasan Al-Dharhani**, a multidisciplinary developer a
 
 </div>
 
+<div align="center">
+
+### [abdulrhmanpromax.github.io](https://abdulrhmanpromax.github.io)
+
+**The official App Store & portfolio** — every app, extension and game in one place, with live demos, direct APK downloads and links to the source.
+
+</div>
+
 ---
 
 ### Open-Source Projects
@@ -49,7 +57,6 @@ I am **Abdulrahman Mohammed Hasan Al-Dharhani**, a multidisciplinary developer a
 |---|---|---|---|
 | [**Zhakkir — ذَكِّر**](https://github.com/abdulrhmanpromax/zhakkir) | Offline-first Islamic companion: Adhkar, bundled audio reminders, Quran, prayer times, Qibla, Zakat & 3 widgets | Kotlin · Compose · Room | [APK](https://github.com/abdulrhmanpromax/zhakkir/releases/latest) · [Site](https://abdulrhmanpromax.github.io/#zhakkir) |
 | [**Quran Karim — القرآن الكريم**](https://github.com/abdulrhmanpromax/quran-karim-android) | Continuous 60fps offline Quran reader (`3.7 MB`, zero internet permission) with Uthmani Hafs script, OLED mode & 6 Tafsirs | Kotlin · Compose · SQLite | [APK](https://github.com/abdulrhmanpromax/abdulrhmanpromax.github.io/releases/download/quran-karim-v3.5/quran-karim-v3.5.apk) · [Site](https://abdulrhmanpromax.github.io/#quran-karim) |
-| [**Space Drone Mobile**](https://github.com/abdulrhmanpromax/space-drone-mobile) | 3D space flight simulator with multi-touch, PS4 DualShock 4 Bluetooth & VR BOX mode | TypeScript · Three.js · Capacitor | [Play](https://abdulrhmanpromax.github.io/space-drone-mobile/) · [APK](https://github.com/abdulrhmanpromax/abdulrhmanpromax.github.io/releases/download/space-drone-mobile-v1.0.0/space-drone-mobile-v1.0.0.apk) |
 | [**Masareefak — مصاريفك**](https://github.com/abdulrhmanpromax/Masareefak) | Ultra-lightweight (`177 KB`), 100% offline bilingual expense & multi-wallet tracker in SAR | React 19 · TypeScript · Tailwind | [Web](https://abdulrhmanpromax.github.io/masareefak/) · [APK](https://github.com/abdulrhmanpromax/abdulrhmanpromax.github.io/releases/download/masareefak-offline-v1.0.0/masareefak-offline-v1.0.0.apk) |
 | [**Yawmiyat Al-Qudwat**](https://github.com/abdulrhmanpromax/yawmiyat-alqudwat) | Daily habits & routines of 105 influential role models with 8 structured tracking templates | HTML/JS · Capacitor 6 | [APK](https://github.com/abdulrhmanpromax/abdulrhmanpromax.github.io/releases/download/yawmiyat-alqudwat-v1.0.0/yawmiyat-alqudwat-v1.0.0.apk) · [Site](https://abdulrhmanpromax.github.io/#yawmiyat-alqudwat) |
 | [**App Store & Portfolio**](https://github.com/abdulrhmanpromax/abdulrhmanpromax.github.io) | Official showcase and direct APK distribution portal for mobile & web releases | JavaScript · GitHub Pages | [Live](https://abdulrhmanpromax.github.io) |
@@ -68,6 +75,18 @@ Three open-source, privacy-first browser extensions — one shared codebase styl
 | <img src="https://raw.githubusercontent.com/abdulrhmanpromax/ClipFlow/main/src/icons/icon-32.png" width="28"> | [**ClipFlow**](https://github.com/abdulrhmanpromax/ClipFlow) | Local-first clipboard manager: smart capture, dedupe, privacy guard, Arabic-aware search | v1.0.0 · source | [![Chrome](https://img.shields.io/badge/-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://github.com/abdulrhmanpromax/ClipFlow/releases/latest/download/ClipFlow-chromium.zip) [![Firefox](https://img.shields.io/badge/-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white)](https://github.com/abdulrhmanpromax/ClipFlow/releases/latest/download/ClipFlow-firefox.zip) |
 | <img src="https://raw.githubusercontent.com/abdulrhmanpromax/MediaFlow/main/src/assets/icon.svg" width="28"> | [**MediaFlow**](https://github.com/abdulrhmanpromax/MediaFlow) | Cross-browser media downloader from one monorepo, with per-store compliance profiles | source | [![Build](https://img.shields.io/badge/-111318?style=flat-square&logo=github&logoColor=white)](https://github.com/abdulrhmanpromax/MediaFlow#commands) |
 
+
+---
+
+### Games & 3D Worlds · ألعاب وعوالم ثلاثية الأبعاد
+
+Three 3D worlds built from scratch: a WebGL flight sim for Android, iOS and the browser, an open-world driving game on real Sanaa map data, and an immersive 3D visit to Al-Masjid an-Nabawi.
+
+| Game | What it is | Built with | Play / Source |
+| :--- | :--- | :--- | :--- |
+| [**Space Drone Mobile**](https://github.com/abdulrhmanpromax/space-drone-mobile) | 3D deep-space flight simulator with multi-touch, PS4 DualShock 4 and VR BOX mode | TypeScript · Three.js · Capacitor | [Play](https://abdulrhmanpromax.github.io/space-drone-mobile/) · [APK](https://github.com/abdulrhmanpromax/abdulrhmanpromax.github.io/releases/download/space-drone-mobile-v1.0.0/space-drone-mobile-v1.0.0.apk) |
+| [**Sanaa Open World — صنعاء عالم مفتوح**](https://github.com/abdulrhmanpromax/sanaa-open-world) | Open-world driving game on `1.77 × 2.34 km` of real Sanaa: 455 OpenStreetMap roads, 3,800 real buildings, Yemeni traffic and four times of day | JavaScript · Three.js · WebGL 2 | [Source](https://github.com/abdulrhmanpromax/sanaa-open-world) · [How to run](https://github.com/abdulrhmanpromax/sanaa-open-world#run-it-locally) |
+| [**Al-Masjid an-Nabawi 3D — المسجد النبوي**](https://github.com/abdulrhmanpromax/haram-3d) | First-person 3D visit to the Prophet's Mosque: courtyard to portico, the real Madinah Adhan, 3D positional audio, Quran and Tahfeez interaction | JavaScript · Three.js · Vite | [Source](https://github.com/abdulrhmanpromax/haram-3d) · [How to run](https://github.com/abdulrhmanpromax/haram-3d#run-it-locally) |
 
 ---
 
