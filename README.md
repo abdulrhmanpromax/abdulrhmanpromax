@@ -58,6 +58,19 @@ I am **Abdulrahman Mohammed Hasan Al-Dharhani**, a multidisciplinary developer a
 
 ---
 
+### Browser Extensions · إضافات المتصفح
+
+Three open-source, privacy-first browser extensions — one shared codebase style, bilingual (EN/AR), zero telemetry, all MIT.
+
+| | Extension | What it does | Published | Download |
+| :---: | :--- | :--- | :--- | :--- |
+| <img src="https://raw.githubusercontent.com/abdulrhmanpromax/NoirFlow/main/extension/icons/icon-32.png" width="28"> | [**NoirFlow**](https://github.com/abdulrhmanpromax/NoirFlow) | Zero-flash adaptive dark mode, per-site themes, smart contrast, WCAG AA checks | [![AMO](https://img.shields.io/amo/v/noirflow?style=flat-square&logo=firefoxbrowser&logoColor=white&label=Firefox%20Add-on)](https://addons.mozilla.org/firefox/addon/noirflow/) | [![Firefox](https://img.shields.io/badge/-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/firefox/addon/noirflow/) [![Chrome](https://img.shields.io/badge/-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://github.com/abdulrhmanpromax/NoirFlow/releases/latest/download/NoirFlow-chromium.zip) [![Safari](https://img.shields.io/badge/-000000?style=flat-square&logo=safari&logoColor=white)](https://github.com/abdulrhmanpromax/NoirFlow/releases/latest/download/NoirFlow-macOS.zip) |
+| <img src="https://raw.githubusercontent.com/abdulrhmanpromax/ClipFlow/main/src/icons/icon-32.png" width="28"> | [**ClipFlow**](https://github.com/abdulrhmanpromax/ClipFlow) | Local-first clipboard manager: smart capture, dedupe, privacy guard, Arabic-aware search | v1.0.0 · source | [![Chrome](https://img.shields.io/badge/-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://github.com/abdulrhmanpromax/ClipFlow/releases/latest/download/ClipFlow-chromium.zip) [![Firefox](https://img.shields.io/badge/-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white)](https://github.com/abdulrhmanpromax/ClipFlow/releases/latest/download/ClipFlow-firefox.zip) |
+| <img src="https://raw.githubusercontent.com/abdulrhmanpromax/MediaFlow/main/src/assets/icon.svg" width="28"> | [**MediaFlow**](https://github.com/abdulrhmanpromax/MediaFlow) | Cross-browser media downloader from one monorepo, with per-store compliance profiles | source | [![Build](https://img.shields.io/badge/-111318?style=flat-square&logo=github&logoColor=white)](https://github.com/abdulrhmanpromax/MediaFlow#commands) |
+
+
+---
+
 ### Selected Engineering & Platforms
 
 - **Foon Store Ecosystem** ([foonstore.shop](https://foonstore.shop) · [foon.zaher.io](https://foon.zaher.io) · [foonstore.whop.site](https://foonstore.whop.site)) — Built and operate automated digital commerce platforms using **Laravel 13**, **PHP 8.4**, **Filament v5**, **MySQL**, and **Tailwind CSS** (`WalletLedgerService`, `/admin` & `/partner` panels, Bot Bridge API), integrating **Binance Pay (USDT)**, **PayPal Business**, **Lemon Squeezy**, and automated REST fulfillment APIs.
