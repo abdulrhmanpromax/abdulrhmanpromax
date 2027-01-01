@@ -77,11 +77,19 @@
 
 ثلاثة عوالم ثلاثية الأبعاد مبنية من الصفر: محاكي طيران فضائي للجوال والمتصفح، ولعبة عالم مفتوح على بيانات صنعاء الحقيقية، وجولة ثلاثية الأبعاد داخل المسجد النبوي.
 
+<div align="center">
+
+<a href="https://abdulrhmanpromax.github.io/space-drone-mobile/"><img src="https://raw.githubusercontent.com/abdulrhmanpromax/space-drone-mobile/main/docs/preview.jpg" width="32%" alt="Space Drone Mobile — 3D space flight simulator"></a>
+<a href="https://abdulrhmanpromax.github.io/sanaa-open-world/"><img src="https://raw.githubusercontent.com/abdulrhmanpromax/sanaa-open-world/main/docs/preview.jpg" width="32%" alt="Sanaa Open World — open-world driving game on real Sanaa map data"></a>
+<a href="https://abdulrhmanpromax.github.io/haram-3d/"><img src="https://raw.githubusercontent.com/abdulrhmanpromax/haram-3d/main/docs/preview.jpg" width="32%" alt="Al-Masjid an-Nabawi 3D — first-person 3D visit"></a>
+
+</div>
+
 | اللعبة | الوصف | التقنيات | الروابط |
 | :--- | :--- | :--- | :--- |
 | [**درون الفضاء — Space Drone**](https://github.com/abdulrhmanpromax/space-drone-mobile) | محاكي طيران فضائي ثلاثي الأبعاد مع تحكم باللمس ويد PS4 DualShock 4 ووضع VR BOX | TypeScript · Three.js · Capacitor | [جرّب](https://abdulrhmanpromax.github.io/space-drone-mobile/) · [APK](https://github.com/abdulrhmanpromax/abdulrhmanpromax.github.io/releases/download/space-drone-mobile-v1.0.0/space-drone-mobile-v1.0.0.apk) |
-| [**صنعاء عالم مفتوح**](https://github.com/abdulrhmanpromax/sanaa-open-world) | لعبة عالم مفتوح على مساحة `1.77 × 2.34 كم` من صنعاء الحقيقية: 455 طريقاً و3,800 مبنى حقيقي، مرور يمني، وأربعة أوقات لليوم | JavaScript · Three.js · WebGL 2 | [الكود](https://github.com/abdulrhmanpromax/sanaa-open-world) · [طريقة التشغيل](https://github.com/abdulrhmanpromax/sanaa-open-world#العربية) |
-| [**المسجد النبوي 3D**](https://github.com/abdulrhmanpromax/haram-3d) | جولة ثلاثية الأبعاد داخل المسجد النبوي: من الساحة إلى الرواق، بأذان المدينة وصوت ثلاثي الأبعاد وتفاعل مع المصاحف وحلقة التحفيظ | JavaScript · Three.js · Vite | [الكود](https://github.com/abdulrhmanpromax/haram-3d) · [طريقة التشغيل](https://github.com/abdulrhmanpromax/haram-3d#العربية) |
+| [**صنعاء عالم مفتوح**](https://github.com/abdulrhmanpromax/sanaa-open-world) | لعبة عالم مفتوح على مساحة `1.77 × 2.34 كم` من صنعاء الحقيقية: 455 طريقاً و3,800 مبنى حقيقي، مرور يمني، وأربعة أوقات لليوم | JavaScript · Three.js · WebGL 2 | [**العب**](https://abdulrhmanpromax.github.io/sanaa-open-world/) · [الكود](https://github.com/abdulrhmanpromax/sanaa-open-world) |
+| [**المسجد النبوي 3D**](https://github.com/abdulrhmanpromax/haram-3d) | جولة ثلاثية الأبعاد داخل المسجد النبوي: من الساحة إلى الرواق، بأذان المدينة وصوت ثلاثي الأبعاد وتفاعل مع المصاحف وحلقة التحفيظ | JavaScript · Three.js · Vite | [**ادخل الجولة**](https://abdulrhmanpromax.github.io/haram-3d/) · [الكود](https://github.com/abdulrhmanpromax/haram-3d) |
 
 ---
 
